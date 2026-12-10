@@ -2,14 +2,16 @@
 
 ## 2.2.0 - 2026-12-09
 
-Combat tuning for a fresh start; see `docs/config-decisions-2.2.0.md`. Mod list unchanged.
+Combat tuning for a fresh start; see `docs/config-decisions-2.2.0.md`.
+
+- Mod list: StructureDamageTweaks 1.3.2 added (server + client). Player-built pieces take a third of the damage from any source; tamed animals do none.
 
 - Enemies scale as if one extra player is nearby (+30% health, +4% damage).
 - Stamina regenerates 50% faster instead of 100%; drains unchanged.
 - Food lasts 25% longer instead of 50%; buffs still do not fade.
 - Skills level 25% faster instead of 50%.
 - Forsaken power cooldown back to vanilla (20 min).
-- Enemies can damage built structures again; boats and carts stay safe.
+- Enemies can damage built structures again, at a third of vanilla damage; boats and carts stay immune.
 - Workbenches block spawns within 20 m instead of 50 m; build range stays 50 m.
 - Tamed animals are essential (knocked down, not killed) and tame 50% faster.
 - Nights a little darker (night brightness modifier 3, was 5; vanilla 0); demister radii 12/16/8 instead of 20/24/10.

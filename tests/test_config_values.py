@@ -83,3 +83,29 @@ class OtherModValues(unittest.TestCase):
         self.assertEqual(cfg["Harvesting"]["ReplantOnHarvest"], "true")
         self.assertEqual(cfg["General"]["Rows"], "3")
         self.assertEqual(cfg["General"]["Columns"], "3")
+
+
+SDT = os.path.join(ROOT, "config", "StructureDamageTweaks.cfg")
+
+
+class StructureDamageTweaksValues(unittest.TestCase):
+    def test_pack_ships_the_mod_on_server_and_clients(self):
+        import json
+        with open(os.path.join(ROOT, "manifest.json"), encoding="utf-8") as fh:
+            deps = json.load(fh)["dependencies"]
+        self.assertIn("Gratak-StructureDamageTweaks-1.3.2", deps)
+        with open(os.path.join(ROOT, "server.json"), encoding="utf-8") as fh:
+            client_only = json.load(fh)["client_only"]
+        self.assertNotIn("Gratak-StructureDamageTweaks", client_only)
+
+    def test_builds_take_a_third_of_the_damage_from_everything(self):
+        cfg = load_ini(SDT)
+        self.assertEqual(cfg["Category"]["NumberOfCategories"], "0")
+        self.assertEqual(cfg["CategoryDefault"]["GlobalKeysNames"], "")
+        # Two entries on purpose: the mod appends a trailing 1 when the two lists
+        # are the same length, and an empty name list still counts as one name.
+        self.assertEqual(cfg["CategoryDefault"]["GlobalKeysMultipliers"], "0.33,0.33")
+        self.assertEqual(cfg["CategoryDefault"]["OnlyPlayerStructures"], "true")
+        self.assertEqual(cfg["TamedCreatures"]["PreventTamedDamage"], "true")
+        self.assertEqual(cfg["Rain"]["PreventRainDamage"], "false")
+        self.assertEqual(cfg["AutoRepair"]["Timer"], "0")
