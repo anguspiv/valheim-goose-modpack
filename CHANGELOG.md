@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.2.0 - 2026-12-09
+
+Combat tuning for a fresh start; see `docs/config-decisions-2.2.0.md`. Mod list unchanged.
+
+- Enemies scale as if one extra player is nearby (+30% health, +4% damage).
+- Stamina regenerates 50% faster instead of 100%; drains unchanged.
+- Food lasts 25% longer instead of 50%; buffs still do not fade.
+- Skills level 25% faster instead of 50%.
+- Forsaken power cooldown back to vanilla (20 min).
+- Enemies can damage built structures again; boats and carts stay safe.
+- Workbenches block spawns within 20 m instead of 50 m; build range stays 50 m.
+- Tamed animals are essential (knocked down, not killed) and tame 50% faster.
+- Nights 3x brighter instead of 5x; demister radii 12/16/8 instead of 20/24/10.
+- Player inventory 7 rows; iron, blackmetal and grausten chests, carts and longships 8x6.
+- No skill loss on death (server also runs the casual death preset: gear stays equipped).
+- Bows: +50% accuracy, scaling with skill. Ballistas ignore players.
+- Quick Stack reaches 20 m and puts trophies in one chest. PlantEasily: 3x3 grid, no stamina, harvest radius 5.
+
 ## 2.1.1 - 2026-11-13
 
 - No gameplay change. Release now publishes to Thunderstore automatically from the GitHub release workflow.
