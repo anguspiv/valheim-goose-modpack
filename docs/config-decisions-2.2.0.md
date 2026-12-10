@@ -24,7 +24,7 @@ Harder:
 | Food.foodDurationMultiplier | 50 | 25 | plan food for long runs; disableFoodDegradation stays true |
 | Experience.* (all 24 skills) | 50 | 25 | slower out-levelling of the biome |
 | Player.guardianBuffCooldown | 600 | 1200 | vanilla: forsaken power once per fight |
-| StructuralIntegrity.disableDamageToPlayerStructures | true | false | raids and trolls can break walls; boats, carts, weather, integrity unchanged |
+| StructuralIntegrity.disableDamageToPlayerStructures | true | false | raids and trolls can break walls, at a third of vanilla damage (StructureDamageTweaks, below); boats, carts, weather, snow, lava, integrity unchanged |
 | Workbench.workbenchEnemySpawnRange | 0 (= range 50) | 20 | benches stop sterilising 50 m; build range stays 50 |
 | Tameable.mortality | 2 (immortal) | 1 (essential) | tames go down and recover, never die |
 | Brightness.nightBrightnessMultiplier | 5 | 3 | not a multiplier: V+ says 5 to 10 is roughly double brightness; 3 keeps nights readable, still night |
@@ -55,7 +55,15 @@ build-helper sections off; wood chest 5x6, personal chest 4x6, karve 6x4.
   `RestockFromNearbyRange` 10 -> 20, `QuickStackTrophiesIntoSameContainer` false -> true.
 - PlantEasily (`config/advize.PlantEasily.cfg`): `UseStamina` true -> false, `HarvestRadius` 3 -> 5,
   `Rows` and `Columns` 2 -> 3.
-- PortalStations, TeleportCreatures, TeleportCarts: unchanged. Mod list and pins unchanged.
+- PortalStations, TeleportCreatures, TeleportCarts: unchanged.
+- **New: StructureDamageTweaks 1.3.2 (Gratak)**, server + client, `config/StructureDamageTweaks.cfg`. Angus asked
+  on the PR that non-enemy damage stay off and that builds not be too easy to destroy. ValheimPlus has no
+  piece-health knob and its damage switch is all-or-nothing, so this mod multiplies every hit on a
+  player-built piece by `0.33` (flat: no boss keys, `GlobalKeysMultipliers = 0.33,0.33`, see the comment in
+  the file for why two entries). Tamed creatures do no damage to builds. Rain handling left to ValheimPlus.
+  Falling trees, fire and your own swings are also back, at a third. Considered and rejected:
+  Rhenn/StructureDamageManager (blocks sources, no multiplier), shudnal/BuildPiecesCustomized (per-piece
+  files), Smoothbrain/Building (a grind skill), reverting to invulnerable (raids stay noise).
 
 ## Server (anguspiv/valheim-server, `server/fly.toml`)
 

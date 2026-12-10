@@ -12,6 +12,7 @@ portal-station network, and ValheimPlus for the small tweaks.
 | [TeleportCreatures](https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCreatures/) | server + client | Tames that are following you come through portals (`OnlyFollow` by default). |
 | [TeleportCarts](https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/) | server + client | An attached cart comes through portals and dungeon doors with you. |
 | [Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) | client only | Restock, trash, sort and quick-stack buttons; area stacking into nearby chests enabled. |
+| [StructureDamageTweaks](https://thunderstore.io/c/valheim/p/Gratak/StructureDamageTweaks/) | server + client | Player-built pieces take a third of the damage from anything; tamed animals do none. Settings in `config/StructureDamageTweaks.cfg`. |
 | [PlantEasily](https://thunderstore.io/c/valheim/p/Advize/PlantEasily/) | client only | Plant in rows and grids with the cultivator, bulk harvest, replant on harvest. Controller bindings built in. |
 | [BepInExPack_Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/) | server + client | The mod loader. |
 
