@@ -27,7 +27,7 @@ Harder:
 | StructuralIntegrity.disableDamageToPlayerStructures | true | false | raids and trolls can break walls; boats, carts, weather, integrity unchanged |
 | Workbench.workbenchEnemySpawnRange | 0 (= range 50) | 20 | benches stop sterilising 50 m; build range stays 50 |
 | Tameable.mortality | 2 (immortal) | 1 (essential) | tames go down and recover, never die |
-| Brightness.nightBrightnessMultiplier | 5 | 3 | nights readable, still night |
+| Brightness.nightBrightnessMultiplier | 5 | 3 | not a multiplier: V+ says 5 to 10 is roughly double brightness; 3 keeps nights readable, still night |
 | Demister.wispLight / wispTorch / mistwalker | 20 / 24 / 10 | 12 / 16 / 8 | mist dangerous at range |
 | Inventory.playerInventoryRows | 9 | 7 | some carry decisions |
 | Inventory.ironChestRows, blackmetalChestRows, graustenChestRows, cartInventoryRows | 10 | 6 | columns stay 8 |

@@ -12,7 +12,7 @@ Combat tuning for a fresh start; see `docs/config-decisions-2.2.0.md`. Mod list 
 - Enemies can damage built structures again; boats and carts stay safe.
 - Workbenches block spawns within 20 m instead of 50 m; build range stays 50 m.
 - Tamed animals are essential (knocked down, not killed) and tame 50% faster.
-- Nights 3x brighter instead of 5x; demister radii 12/16/8 instead of 20/24/10.
+- Nights a little darker (night brightness modifier 3, was 5; vanilla 0); demister radii 12/16/8 instead of 20/24/10.
 - Player inventory 7 rows; iron, blackmetal and grausten chests, carts and longships 8x6.
 - No skill loss on death (server also runs the casual death preset: gear stays equipped).
 - Bows: +50% accuracy, scaling with skill. Ballistas ignore players.
